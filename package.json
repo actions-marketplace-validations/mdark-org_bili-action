@@ -39,7 +39,7 @@
   "dependencies": {
     "@actions/core": "^1.11.1",
     "ofetch": "^1.4.1",
-    "python-format-js": "^1.4.3",
+    "python-format-js": "^1.4.6",
     "zod": "^3.24.2",
     "md5": "^2.3.0"
   },
